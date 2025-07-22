@@ -6,7 +6,7 @@
 
 **Stack**: React/Tailwind (Frontend), Node.js/FeathersJS (Backend), Supabase (DB/Auth), BrightData (APIs), Render (Hosting)
 
-![Diagrama](https://file.notion.so/f/f/d1e9f3d0-7d57-814e-9986-0003963f7784/76d69657-c2be-4236-83b7-dbcdf33d5691/ChatGPT_Image_21_de_jul._de_2025_22_24_51.png?table=block&id=2389f3d0-7d57-8004-a54e-faba1151bf24&spaceId=d1e9f3d0-7d57-814e-9986-0003963f7784&expirationTimestamp=1753171200000&signature=Yyzx-kbWUBZOcOIVIcITiRB1Zil0fhszux-4OBejAMY&downloadName=ChatGPT+Image+21+de+jul.+de+2025%2C+22_24_51.png)
+![Diagrama do Backend](https://file.notion.so/f/f/d1e9f3d0-7d57-814e-9986-0003963f7784/1e0b93ee-c8a2-437c-b517-003555fd1c6d/image.png?table=block&id=2389f3d0-7d57-802b-920d-fc90f87035d4&spaceId=d1e9f3d0-7d57-814e-9986-0003963f7784&expirationTimestamp=1753171200000&signature=uus8ptsIPBupHEvrBMYZo6A1WLbEP6TzirVymdvGgs4&downloadName=image.png)
 
 ## Layout
 > https://motiff.com/file/KYYMYwYg8uCcUZeAfIYgPms?nodeId=0%3A1&type=dev
