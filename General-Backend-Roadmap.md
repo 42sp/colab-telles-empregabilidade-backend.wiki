@@ -8,15 +8,9 @@
 
 ![Diagrama do Backend](https://file.notion.so/f/f/d1e9f3d0-7d57-814e-9986-0003963f7784/1e0b93ee-c8a2-437c-b517-003555fd1c6d/image.png?table=block&id=2389f3d0-7d57-802b-920d-fc90f87035d4&spaceId=d1e9f3d0-7d57-814e-9986-0003963f7784&expirationTimestamp=1753171200000&signature=uus8ptsIPBupHEvrBMYZo6A1WLbEP6TzirVymdvGgs4&downloadName=image.png)
 
-## Layout
-> https://motiff.com/file/KYYMYwYg8uCcUZeAfIYgPms?nodeId=0%3A1&type=dev
-* tech@42sp.org.br
-* Bs6o$MSLyn9P8#
-
 ## Configuração inicial de máquina
 * Instalação do NVM para administrar versões de nodejs
 * Versão de nodejs > 24
-* Chrome com a extensão React Dev tools
 * VScode para codar com extensões (eslint, prettier, tailwind css) se quiserem usar a extensão do github copilot pra ajudar na ajuda de código, podem usar.
 * Postman para testar as conexões de API
 * Gerar sua chave publica ssh (se não tiver) para registrar no github e clonar repositório.
@@ -30,9 +24,8 @@
 * Tentar deixar as funções comentadas para fácil organização
 
 ## Links úteis
-* > https://ui.shadcn.com/ (componentes)
-* > https://tailwindcss.com/ (estilos)
-* > https://www.youtube.com/watch?v=er_QPBldsXE (Aula exemplo e práticas)
+* > https://feathersjs.com/
+* > https://nodejs.org/en
 
 ## **Fases do Projeto**
 
